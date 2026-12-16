@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>الراوي | منصة خدمات الجمعيات الأهلية</title>
+<meta name="claude:search" content="موقع عربي لمنصة خدمات للجمعيات والمؤسسات الأهلية. يتصفح الزائر الخدمات بتبويبات، ويقارن خمس باقات سنوية أو شهرية، ويستعرض مسارات العمل ونماذج السجلات والهيكل التنظيمي والتدريب، ثم يرسل طلبًا. أخضر داكن مع ذهبي.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500&family=Noto+Kufi+Arabic:wght@600;800&display=swap">
+<style>
+:root{--bg:#F4F7F6;--surface:#fff;--ink:#12292B;--muted:#4F6567;--brand:#0F4C4A;--brand-ink:#fff;--accent:#E3A21A;--line:#D5E0DE;--tint:#E2EEEB;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0C1819;--surface:#132527;--ink:#E7F0EE;--muted:#9DB4B1;--brand:#5FC1B6;--brand-ink:#08201F;--accent:#F0B63A;--line:#24403F;--tint:#173032;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0C1819;--surface:#132527;--ink:#E7F0EE;--muted:#9DB4B1;--brand:#5FC1B6;--brand-ink:#08201F;--accent:#F0B63A;--line:#24403F;--tint:#173032;color-scheme:dark}
+html{scroll-padding-top:5rem;scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.8 "IBM Plex Sans Arabic",Tahoma,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:"Noto Kufi Arabic","IBM Plex Sans Arabic",Tahoma,sans-serif;line-height:1.35;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4rem}
+.logo{font:800 1.5rem "Noto Kufi Arabic",sans-serif;text-decoration:none;color:var(--brand)}
+nav{display:flex;gap:1.1rem;font-size:.92rem}
+nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--brand);color:var(--brand-ink);padding:.6rem 1.3rem;border-radius:.5rem;text-decoration:none;border:0;font:inherit;font-weight:500;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.hero{padding:4rem 0 3rem;display:grid;gap:2.5rem;grid-template-columns:1.2fr 1fr;align-items:center}
+.hero h1{font-size:clamp(2rem,5.2vw,3.5rem);font-weight:800}
+.hero p{color:var(--muted);max-width:34rem;margin:1.25rem 0 1.75rem}
+.acts{display:flex;gap:.75rem;flex-wrap:wrap}
+.finder{background:var(--brand);color:var(--brand-ink);border-radius:1rem;padding:1.5rem}
+.finder h2{font-size:1.15rem;margin-bottom:.8rem}
+.finder button{display:flex;justify-content:space-between;width:100%;text-align:start;background:rgba(255,255,255,.12);color:inherit;border:1px solid rgba(255,255,255,.25);border-radius:.5rem;padding:.65rem 1rem;margin-top:.5rem;font:inherit;cursor:pointer}
+.finder button:hover{background:rgba(255,255,255,.22)}
+.finder small{opacity:.85}
+section{padding:3rem 0}
+.alt-bg{background:var(--tint)}
+.head{max-width:38rem;margin-bottom:1.75rem}
+.head h2{font-size:clamp(1.5rem,3.5vw,2.1rem);font-weight:800}
+.head p{color:var(--muted);margin:.5rem 0 0}
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.tabs button{padding:.4rem 1.05rem;border-radius:2rem;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:.95rem;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(15.5rem,1fr));gap:1rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:.75rem;padding:1.2rem;display:flex;flex-direction:column;gap:.35rem}
+.card h3{font-size:1.02rem}
+.card p{margin:0;color:var(--muted);font-size:.93rem;flex:1}
+.card .tag{font-size:.8rem;color:var(--muted)}
+.card .price{font-weight:500;color:var(--brand);margin-top:.4rem}
+.card .btn{margin-top:.6rem;padding:.4rem 1rem;font-size:.9rem;align-self:flex-start}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(12.5rem,1fr));gap:1rem}
+.plan{background:var(--surface);border:1px solid var(--line);border-radius:.75rem;padding:1.3rem}
+.plan.top{border:2px solid var(--accent)}
+.plan h3{font-size:1.1rem}
+.plan .sub{color:var(--muted);font-size:.88rem;margin:0}
+.plan .p{font:800 1.8rem "Noto Kufi Arabic",sans-serif;margin:.5rem 0}
+.plan .p span{font:400 .85rem "IBM Plex Sans Arabic",sans-serif;color:var(--muted)}
+.plan ul{list-style:none;padding:0;margin:.8rem 0 0;color:var(--muted);font-size:.92rem}
+.plan li{padding:.25rem 0;border-top:1px solid var(--line)}
+.flow{list-style:none;padding:0;margin:0;display:grid;gap:.75rem}
+.flow li{display:grid;grid-template-columns:2.5rem 1fr;gap:1rem;background:var(--surface);border:1px solid var(--line);border-radius:.75rem;padding:.9rem 1.1rem;align-items:center}
+.flow .n{font:800 1.3rem "Noto Kufi Arabic",sans-serif;color:var(--brand)}
+.flow b{font-weight:500;display:block}
+.flow span{color:var(--muted);font-size:.9rem}
+.org{display:grid;grid-template-columns:1fr 1.2fr;gap:1.5rem}
+.roles{display:grid;gap:.5rem;align-content:start}
+.roles button{text-align:start;background:var(--surface);color:var(--ink);border:1.5px solid var(--line);border-radius:.6rem;padding:.7rem 1rem;font:inherit;cursor:pointer}
+.roles button[aria-pressed="true"]{border-color:var(--brand);background:var(--tint)}
+.roles small{display:block;color:var(--muted)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:.75rem;padding:1.4rem}
+.panel ul{padding-inline-start:1.2rem;color:var(--muted)}
+.contact{background:var(--tint);border-radius:1rem;padding:2rem;display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+form{display:grid;gap:.7rem}
+label{font-size:.9rem;color:var(--muted)}
+input,select,textarea{width:100%;font:inherit;padding:.55rem .8rem;border-radius:.5rem;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+#ok{color:var(--brand);font-weight:500;min-height:1.6em;margin:0}
+footer{border-top:1px solid var(--line);padding:1.5rem 0;color:var(--muted);font-size:.9rem}
+@media (max-width:820px){nav{display:none}.hero,.contact,.org{grid-template-columns:1fr}.hero{padding-top:2.5rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="#top">الراوي</a>
+<nav aria-label="التنقل"><a href="#services">الخدمات</a><a href="#plans">الباقات</a><a href="#flows">مسارات العمل</a><a href="#forms">النماذج</a><a href="#org">الهيكل</a><a href="#learn">التدريب</a><a href="#contact">تواصل</a></nav>
+<a class="btn" href="#contact">ابدأ طلبك</a></div></header>
+<main id="top">
+<div class="wrap hero">
+<div><h1>جمعيتك تخدم مجتمعها. وأوراقها علينا.</h1>
+<p>من التأسيس إلى اللوائح والحسابات الختامية، نجهّز ملفات جمعيتك وندير مستنداتها في مكان واحد، لتركّز على برامجك.</p>
+<div class="acts"><a class="btn" href="#services">استعرض الخدمات</a><a class="btn alt" href="#plans">قارن الباقات</a></div></div>
+<aside class="finder" aria-label="اختر احتياجك"><h2>ما الذي تحتاجه الآن؟</h2>
+<button data-go="التأسيس"><span>تأسيس جمعية جديدة</span><small>التأسيس</small></button>
+<button data-go="الحوكمة"><span>تحديث اللائحة أو الإجراءات</span><small>الحوكمة</small></button>
+<button data-go="التمويل"><span>تجهيز طلب منحة</span><small>التمويل</small></button>
+<button data-go="المالية"><span>اعتماد الحسابات الختامية</span><small>المالية</small></button></aside>
+</div>
+
+<section id="services"><div class="wrap">
+<div class="head"><h2>الخدمات</h2><p>اعرف الرسوم قبل أن تطلب. رسوم الخدمات منفصلة عن الاشتراك.</p></div>
+<div class="tabs" id="t-s" role="group" aria-label="فئات الخدمات"></div><div class="grid" id="g-s"></div>
+</div></section>
+
+<section id="plans" class="alt-bg"><div class="wrap">
+<div class="head"><h2>باقات الاشتراك</h2><p>خمس باقات بمزايا واضحة. يبدأ التفعيل بعد مراجعة بيانات المؤسسة.</p></div>
+<div class="tabs" id="t-p" role="group" aria-label="مدة الاشتراك"></div><div class="plans" id="g-p"></div>
+</div></section>
+
+<section id="flows"><div class="wrap">
+<div class="head"><h2>مسارات العمل</h2><p>اختر مسارًا لترى ترتيب الخطوات والمسؤول عن كل خطوة.</p></div>
+<div class="tabs" id="t-w" role="group" aria-label="المسارات"></div><ol class="flow" id="g-w"></ol>
+</div></section>
+
+<section id="forms" class="alt-bg"><div class="wrap">
+<div class="head"><h2>النماذج والسجلات</h2><p>قوالب استرشادية تُراجع وفق لائحة مؤسستك قبل اعتمادها.</p></div>
+<div class="tabs" id="t-f" role="group" aria-label="فئات النماذج"></div><div class="grid" id="g-f"></div>
+</div></section>
+
+<section id="org"><div class="wrap">
+<div class="head"><h2>الهيكل التنظيمي</h2><p>اختر دورًا لتعرف مسؤولياته والنماذج المرتبطة به.</p></div>
+<div class="org"><div class="roles" id="r-o"></div><div class="panel" id="p-o" aria-live="polite"></div></div>
+</div></section>
+
+<section id="learn" class="alt-bg"><div class="wrap">
+<div class="head"><h2>التدريب والاستشارات</h2><p>موضوعات مرتبطة باحتياج المؤسسة، وخبراء لمراجعة قراراتك.</p></div>
+<div class="tabs" id="t-l" role="group" aria-label="التدريب أو الخبراء"></div><div class="grid" id="g-l"></div>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="contact">
+<div><h2 style="font-size:1.7rem;font-weight:800">تواصل معنا</h2><p style="color:var(--muted)">اكتب لنا احتياجك وسنرد عليك خلال يوم عمل.</p></div>
+<form id="f">
+<div><label for="n">اسم المؤسسة</label><input id="n" required></div>
+<div><label for="s">الطلب</label><select id="s"></select></div>
+<div><label for="m">رسالتك</label><textarea id="m" rows="3"></textarea></div>
+<button class="btn" type="submit">أرسل الطلب</button><p id="ok" role="status"></p>
+</form></div></div></section>
+</main>
+<footer><div class="wrap">© ٢٠٢٦ الراوي. صفحة تجريبية، والبيانات والأسعار أمثلة.</div></footer>
+
+<script>
+var $=function(i){return document.getElementById(i)};
+var fmt=function(n){return n.toLocaleString("ar-EG")};
+function tabs(id,list,cur,fn){var el=$(id);el.innerHTML="";list.forEach(function(c){var b=document.createElement("button");b.textContent=c;b.setAttribute("aria-pressed",c===cur);b.onclick=function(){fn(c)};el.appendChild(b)})}
+function uniq(a){return ["الكل"].concat(a.filter(function(v,i){return a.indexOf(v)===i}))}
+var SV=[["التأسيس","ملف التأسيس والإشهار","تجهيز مستندات تأسيس الجمعية وبياناتها.",1200],
+["التأسيس","تعديل النظام الأساسي","تنظيم ملف تعديل اللائحة والمستندات المرتبطة.",1200],
+["الحوكمة","لائحة النظام الداخلي","صياغة لائحة تحدد المسؤوليات والإجراءات.",1200],
+["الحوكمة","دليل الإجراءات","توثيق إجراءات العمل لتسهيل مهام العاملين.",1200],
+["الحوكمة","متابعة السجلات شهريًا","مراجعة السجلات الإدارية وبيان الملاحظات.",1500],
+["العضوية والمجالس","أوراق الجمعية العمومية","تجهيز المستندات والمحاضر للمراجعة.",1200],
+["العضوية والمجالس","مشروع محاضر المجلس","إعداد المحضر من جدول الأعمال وبيانات الاجتماع.",0],
+["التمويل","ملف المنحة","تنظيم المستندات حسب متطلبات الجهة المانحة.",1200],
+["التمويل","ترخيص جمع المال","مراجعة ملف الطلب والمستندات اللازمة.",0],
+["التطوير المؤسسي","الخطة الاستراتيجية","صياغة الأهداف والبرامج ومؤشرات المتابعة.",1200],
+["التطوير المؤسسي","الهيكل والوصف الوظيفي","تحديد الإدارات والمهام ومتطلبات الوظائف.",1200],
+["الضرائب والتأمينات","فتح الملف الضريبي","متابعة المتطلبات مع المختص.",0],
+["الضرائب والتأمينات","ملف التأمينات الاجتماعية","متابعة متطلبات فتح الملف.",0],
+["المالية","اعتماد الحسابات الختامية","مراجعة واعتماد الحسابات من محاسب قانوني.",2000],
+["الاستشارات","استشارة مع مختص","مناقشة مسألتك والمستندات المطلوبة لها.",1000],
+["الاستشارات","الرد على الملاحظات","مراجعة الملاحظات وإعداد مشروع الرد.",1200]];
+var sc="الكل";
+function dS(){tabs("t-s",uniq(SV.map(function(x){return x[0]})),sc,function(c){sc=c;dS()});
+$("g-s").innerHTML=SV.filter(function(x){return sc==="الكل"||x[0]===sc}).map(function(x){return '<article class="card"><span class="tag">'+x[0]+'</span><h3>'+x[1]+'</h3><p>'+x[2]+'</p><div class="price">'+(x[3]?fmt(x[3])+" ج.م":"يُحدد بعد المراجعة")+'</div><button class="btn" data-ask="'+x[1]+'">اطلب الخدمة</button></article>'}).join("")}
+var PL=[["الرمزية","حضور أولي",1000,["حساب للمؤسسة","بريد إلكتروني","تصفح الفعاليات"]],
+["الأساسية","الفريق الأساسي",2000,["حتى ٥ مستخدمين","التشريعات","الدعم الفني","الملفات الإلكترونية"]],
+["المتقدمة","فريق أوسع",3000,["حتى ١٠ مستخدمين","كل مزايا الأساسية","إدارة الاجتماعات"]],
+["الاحترافية","مؤسسات متنامية",4000,["حتى ٢٠ مستخدمًا","كل مزايا المتقدمة","خدمات تفصيلية"]],
+["المؤسسات الكبرى","إدارة متكاملة",10000,["حتى ٤٠ مستخدمًا","أرشفة وتخزين الملفات","لوحة تحكم ومساعد ذكي","استشارات"]]];
+var pp="سنوي";
+function dP(){tabs("t-p",["سنوي","شهري"],pp,function(c){pp=c;dP()});
+$("g-p").innerHTML=PL.map(function(x,i){var v=pp==="سنوي"?x[2]:Math.round(x[2]/10);return '<div class="plan'+(i===2?" top":"")+'"><h3>'+x[0]+'</h3><p class="sub">'+x[1]+'</p><div class="p">'+fmt(v)+' <span>ج.م / '+(pp==="سنوي"?"سنة":"شهر")+'</span></div><ul>'+x[3].map(function(f){return "<li>"+f+"</li>"}).join("")+'</ul></div>'}).join("")}
+var WF={"قبول عضوية جديدة":[["تقديم طلب العضوية","موظف الاستقبال"],["قيد الطلب في السجل","موظف الاستقبال"],["سداد رسم العضوية","موظف التحصيل"],["عرض الطلب على لجنة العضوية","لجنة العضوية"],["قرار مجلس الإدارة","مجلس الإدارة"],["القيد في سجل الأعضاء","أمين السر"]],
+"تنظيم اجتماع مجلس الإدارة":[["تحديد الموعد وجدول الأعمال","رئيس المجلس"],["إرسال الدعوات","أمين السر"],["تسجيل الحضور","أمين السر"],["مناقشة البنود واتخاذ القرارات","المجلس"],["كتابة المحضر","أمين السر"],["متابعة التكليفات","المدير التنفيذي"]],
+"إعداد تعاون مؤسسي":[["تحديد جهة التعاون والهدف","المدير التنفيذي"],["مراجعة قانونية للمسودة","الشؤون القانونية"],["اعتماد المجلس","مجلس الإدارة"],["توقيع بروتوكول التعاون","رئيس المجلس"],["متابعة التنفيذ","البرامج والمشروعات"]]};
+var wc=Object.keys(WF)[0];
+function dW(){tabs("t-w",Object.keys(WF),wc,function(c){wc=c;dW()});
+$("g-w").innerHTML=WF[wc].map(function(s,i){return '<li><span class="n">'+fmt(i+1)+'</span><div><b>'+s[0]+'</b><span>المسؤول: '+s[1]+'</span></div></li>'}).join("")}
+var FM=[["العضوية","طلب عضوية","بيانات المتقدم وطلب الانضمام."],["العضوية","محضر لجنة العضوية","مراجعة المستندات والتوصية للمجلس."],["العضوية","طلب استقالة","طلب العضو لإتمام إجراءات الاستقالة."],["مجلس الإدارة","قرار مجلس الإدارة","توثيق القرار وإخطار صاحب الشأن."],["مجلس الإدارة","محضر مجلس الإدارة","الحضور والقرارات والمسؤوليات."],["الحوكمة","إفصاح عن تضارب المصالح","تسجيل العلاقات والإجراء المتخذ."],["المراسلات","سجل الصادر والوارد","قيد المكاتبات الرسمية."],["الأنشطة","نموذج تنفيذ نشاط","بيانات النشاط والميزانية والتقييم."],["المالية","سجل الإيرادات والمصروفات","تتبع الحركة المالية للمؤسسة."]];
+var fc="الكل";
+function dF(){tabs("t-f",uniq(FM.map(function(x){return x[0]})),fc,function(c){fc=c;dF()});
+$("g-f").innerHTML=FM.filter(function(x){return fc==="الكل"||x[0]===fc}).map(function(x){return '<article class="card"><span class="tag">'+x[0]+'</span><h3>'+x[1]+'</h3><p>'+x[2]+'</p><button class="btn" data-ask="نموذج: '+x[1]+'">اطلب النموذج</button></article>'}).join("")}
+var RL=[["مجلس الإدارة","التوجيه والإشراف",["مراجعة الموضوعات واتخاذ القرارات","متابعة تنفيذ القرارات","اعتماد ما يخص المجلس وفق اللائحة"],"محضر مجلس الإدارة، قرار مجلس الإدارة"],
+["المدير التنفيذي","تنسيق العمل",["تنفيذ قرارات المجلس","الإشراف على الفرق","رفع التقارير الدورية"],"نموذج تنفيذ نشاط"],
+["البرامج والمشروعات","التخطيط والمتابعة",["إعداد خطط البرامج","متابعة التنفيذ والمؤشرات","كتابة تقارير الأنشطة"],"نموذج تنفيذ نشاط"],
+["المالية والحسابات","السجلات المالية",["قيد الإيرادات والمصروفات","إعداد الحسابات الختامية","حفظ المستندات المالية"],"سجل الإيرادات والمصروفات"],
+["الشؤون القانونية","المراجعة والامتثال",["مراجعة العقود واللوائح","متابعة متطلبات الجهات الرقابية","الإفصاح عن تضارب المصالح"],"إفصاح عن تضارب المصالح"],
+["الموارد البشرية","تنظيم الفريق",["ملفات العاملين","الوصف الوظيفي","سجلات الحضور والإجازات"],"سجل الصادر والوارد"]];
+var rc=0;
+function dR(){$("r-o").innerHTML=RL.map(function(x,i){return '<button aria-pressed="'+(i===rc)+'" data-role="'+i+'">'+x[0]+'<small>'+x[1]+'</small></button>'}).join("");
+var r=RL[rc];$("p-o").innerHTML='<h3>'+r[0]+'</h3><ul>'+r[2].map(function(d){return "<li>"+d+"</li>"}).join("")+'</ul><p><b>نماذج مرتبطة:</b> '+r[3]+'</p><p style="color:var(--muted);font-size:.88rem">تصور استرشادي، وتُضبط الصلاحيات وفق لائحة المؤسسة.</p>'}
+var LN={"التدريب":[["الحوكمة لأعضاء المجالس","فهم الأدوار والمسؤوليات والقرارات."],["إدارة السجلات والمستندات","تنظيم الملفات وفق متطلبات الجهات."],["كتابة طلبات المنح","من الفكرة إلى الميزانية والمؤشرات."],["أساسيات الحسابات للجمعيات","قيد الحركة المالية وإعداد التقارير."]],
+"الخبراء":[["خبير قانوني","اللوائح والتأسيس والمراسلات الرسمية."],["محاسب قانوني","الحسابات الختامية والميزانية."],["مستشار تمويل","المنح وجمع الموارد."],["مستشار تطوير مؤسسي","الاستراتيجية والهياكل والوصف الوظيفي."]]};
+var lc="التدريب";
+function dL(){tabs("t-l",Object.keys(LN),lc,function(c){lc=c;dL()});
+$("g-l").innerHTML=LN[lc].map(function(x){return '<article class="card"><h3>'+x[0]+'</h3><p>'+x[1]+'</p><button class="btn" data-ask="'+lc+': '+x[0]+'">سجّل اهتمامك</button></article>'}).join("")}
+var sel=$("s");
+SV.map(function(x){return x[1]}).concat(["تدريب أو استشارة","استفسار عن الباقات"]).forEach(function(t){var o=document.createElement("option");o.textContent=t;sel.appendChild(o)});
+dS();dP();dW();dF();dR();dL();
+document.addEventListener("click",function(e){var t=e.target;
+ if(t.dataset.go){sc=t.dataset.go;dS();$("services").scrollIntoView()}
+ var b=t.closest("button");if(!b)return;
+ if(b.dataset.go){sc=b.dataset.go;dS();$("services").scrollIntoView()}
+ if(b.dataset.role!==undefined){rc=+b.dataset.role;dR()}
+ if(b.dataset.ask){var o=document.createElement("option");o.textContent=b.dataset.ask;sel.appendChild(o);sel.value=b.dataset.ask;$("contact").scrollIntoView()}});
+$("f").onsubmit=function(e){e.preventDefault();$("ok").textContent="تم استلام طلبك. سنتواصل معك قريبًا."};
+</script>
+</body>
+</html>
